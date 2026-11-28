@@ -10,4 +10,9 @@ public class ReceptionUI
 	frame.setLayout(null);
 	frame.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
 
+
+	//create TEXT-type fields for data entry
+	//add first field for the client's name
+	JTextField nume = new JTextField();
+
 }

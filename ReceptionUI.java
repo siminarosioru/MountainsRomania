@@ -12,7 +12,7 @@ public class ReceptionUI
 
 
 	//create TEXT-type fields for data entry
-	//add first field for the client's name
-	JTextField nume = new JTextField();
+	JTextField nume = new JTextField();		//add first field for the client's name
+	JTextField prenume = new JTextField();	//add second field for the client's first name
 
 }

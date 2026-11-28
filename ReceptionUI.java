@@ -16,4 +16,9 @@ public class ReceptionUI
 	JTextField prenume = new JTextField();	//add second field for the client's first name
 	JTextField buletin = new JTextField();	//add third field for the client's identity card or passport
 
+	//set position and size of fields
+	nume.setBounds(20, 30, 150, 25);
+	prenume.setBounds(20, 60, 150, 25);
+	buletin.setBounds(20, 90, 150, 25);
+
 }

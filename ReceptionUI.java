@@ -14,5 +14,6 @@ public class ReceptionUI
 	//create TEXT-type fields for data entry
 	JTextField nume = new JTextField();		//add first field for the client's name
 	JTextField prenume = new JTextField();	//add second field for the client's first name
+	JTextField buletin = new JTextField();	//add third field for the client's identity card or passport
 
 }

@@ -27,5 +27,13 @@ public class ReceptionUI
 
 	//button position
 	addClient.setBounds(20, 130, 150, 30);
-	
+
+	//add the elements to the window
+	frame.add(nume);
+	frame.add(prenume);
+	frame.add(buletin);
+	frame.add(addClient);
+
+
+
 }

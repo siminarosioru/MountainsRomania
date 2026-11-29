@@ -21,4 +21,9 @@ public class ReceptionUI
 	prenume.setBounds(20, 60, 150, 25);
 	buletin.setBounds(20, 90, 150, 25);
 
+
+	//create "Add client" button
+	JButton addClient = new JButton("Add client ");
+
+	
 }

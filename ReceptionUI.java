@@ -25,5 +25,7 @@ public class ReceptionUI
 	//create "Add client" button
 	JButton addClient = new JButton("Add client ");
 
+	//button position
+	addClient.setBounds(20, 130, 150, 30);
 	
 }

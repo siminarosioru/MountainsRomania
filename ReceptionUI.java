@@ -42,7 +42,9 @@ public class ReceptionUI
 	//create the table model
 	model = new DefaultTableModel(coloane, 0);
 
-	
+	//create the table based on the model
+	JTable table = new JTable(model);
+
 
 
 }

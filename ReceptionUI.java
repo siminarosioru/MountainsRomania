@@ -39,6 +39,9 @@ public class ReceptionUI
 	//table column names
 	String[] coloane = {"Nr: ", "Nume: ", "Prenume: ", "Buletin / Pasaport: ", "Camera"};
 
+	//create the table model
+	model = new DefaultTableModel(coloane, 0);
+
 	
 
 

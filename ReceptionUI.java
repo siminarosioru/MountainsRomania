@@ -35,5 +35,11 @@ public class ReceptionUI
 	frame.add(addClient);
 
 
+	//the customer table
+	//table column names
+	String[] coloane = {"Nr: ", "Nume: ", "Prenume: ", "Buletin / Pasaport: ", "Camera"};
+
+	
+
 
 }

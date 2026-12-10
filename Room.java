@@ -26,6 +26,9 @@ public class Room
 		this.ocupata = false;
 	}
 
-	
+	//add a getter function for the room number
+	public int getNrCamera() {
+		return m_nrCamera;
+	}
     
   }

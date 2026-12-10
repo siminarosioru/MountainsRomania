@@ -30,5 +30,10 @@ public class Room
 	public int getNrCamera() {
 		return m_nrCamera;
 	}
+
+	//add a getter function for the number of beds
+	public int getNrPaturi() {
+		return m_nrPaturi;
+	}
     
   }

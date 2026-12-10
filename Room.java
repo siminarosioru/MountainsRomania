@@ -17,5 +17,15 @@ public class Room
 		this.m_baieProprie = baieProprie;
 		this.ocupata = ocupata;
 	}
+
+	//another constructor to create the relationship with ReceptionUI
+	public Room(int nrCamera ) {
+		this.m_nrCamera = nrCamera;
+		this.m_nrPaturi = 2;
+		this.m_baieProprie = true;
+		this.ocupata = false;
+	}
+
+	
     
   }

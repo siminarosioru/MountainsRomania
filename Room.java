@@ -40,6 +40,10 @@ public class Room
 	public boolean getBaieProprie() {
 		return m_baieProprie;
 	}
-	
+
+	//add a getter function for the question: is the room occupied?
+	public boolean getOcupata() {
+		return ocupata;
+	}
     
   }

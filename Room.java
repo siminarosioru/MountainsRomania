@@ -35,5 +35,11 @@ public class Room
 	public int getNrPaturi() {
 		return m_nrPaturi;
 	}
+
+	//add a getter function for the private bathroom
+	public boolean getBaieProprie() {
+		return m_baieProprie;
+	}
+	
     
   }

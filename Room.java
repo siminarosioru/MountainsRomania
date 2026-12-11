@@ -45,5 +45,11 @@ public class Room
 	public boolean getOcupata() {
 		return ocupata;
 	}
-    
+
+	//add a setter function for the question: is the room occupied?
+	public void setOcupata(boolean ocupata) {
+		this.ocupata =ocupata;
+	}
+
+	  
   }

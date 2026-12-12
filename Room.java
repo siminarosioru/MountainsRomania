@@ -51,5 +51,10 @@ public class Room
 		this.ocupata =ocupata;
 	}
 
+	//create a function that returns a string representation of the object
+	public String toString() {
+		return "Camera" + m_nrCamera + 
+				(ocupata ? " (ocupata)" : " (libera)");
+	}
 	  
   }

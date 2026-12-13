@@ -10,6 +10,7 @@ public class RoomUI
 		JFrame frame = new JFrame("Rooms");
 
 		frame.setSize(500, 300);
+		frame.setLayout(null);
 		
   	}
   

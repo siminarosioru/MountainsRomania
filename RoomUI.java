@@ -6,7 +6,10 @@ public class RoomUI
   //constructor
 	public RoomUI()
 	{
+		//create the JFrame class, which represents the "Rooms"
+		JFrame frame = new JFrame("Rooms");
 
-  }
+		
+  	}
   
 }

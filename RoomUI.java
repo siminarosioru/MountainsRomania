@@ -9,6 +9,7 @@ public class RoomUI
 		//create the JFrame class, which represents the "Rooms"
 		JFrame frame = new JFrame("Rooms");
 
+		frame.setSize(500, 300);
 		
   	}
   

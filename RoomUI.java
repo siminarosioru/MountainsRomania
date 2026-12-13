@@ -1,5 +1,8 @@
 package chalet;
 
+//imports for the graphical interface
+import javax.swing.JFrame;
+
 //create the RoomUI class for table with rooms
 public class RoomUI 
 {

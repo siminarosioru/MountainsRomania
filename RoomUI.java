@@ -12,6 +12,8 @@ public class RoomUI
   //declare the model
   private static DefaultTableModel model;
 
+  //declare the table
+  private static JTable table;
 	
   //constructor
 	public RoomUI()

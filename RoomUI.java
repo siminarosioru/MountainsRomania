@@ -8,6 +8,10 @@ public class RoomUI
 {
   //the connection between the ReceptionUI interface and the list of rooms
   public static ArrayList<Room> camere = new ArrayList<>();
+
+  //declare the model
+  private static DefaultTableModel model;
+
 	
   //constructor
 	public RoomUI()

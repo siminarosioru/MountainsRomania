@@ -6,6 +6,9 @@ import javax.swing.JFrame;
 //create the RoomUI class for table with rooms
 public class RoomUI 
 {
+  //the connection between the ReceptionUI interface and the list of rooms
+  public static ArrayList<Room> camere = new ArrayList<>();
+	
   //constructor
 	public RoomUI()
 	{

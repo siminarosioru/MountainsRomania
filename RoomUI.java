@@ -23,6 +23,9 @@ public class RoomUI
 		//create the table model
 		model = new DefaultTableModel(coloane, 0);
 
+		//create the table based on the model
+		table = new JTable(model);
+
 		
 
 		

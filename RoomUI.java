@@ -20,6 +20,11 @@ public class RoomUI
 		//create the table columns
 		String[] coloane = {"Camera", "Paturi", "Baie", "Status"};
 
+		//create the table model
+		model = new DefaultTableModel(coloane, 0);
+
+		
+
 		
   	}
   

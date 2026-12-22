@@ -15,6 +15,12 @@ public class RoomUI
 		frame.setSize(500, 300);
 		frame.setLayout(null);
 		frame.setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
+
+
+		//create the table columns
+		String[] coloane = {"Camera", "Paturi", "Baie", "Status"};
+
+		
   	}
   
 }

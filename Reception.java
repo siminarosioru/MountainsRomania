@@ -58,5 +58,10 @@ public class Reception
 	public void setCamera(Room camera) {
 		this.camera =camera;
 	}	
+
+	//add getter function
+	public Room getCamera() {
+		return camera;
+	}
   
 }

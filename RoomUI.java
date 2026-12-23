@@ -14,7 +14,19 @@ public class RoomUI
 
   //declare the table
   private static JTable table;
-	
+
+  //create the rooms
+  public static void initializareCamere() {
+		if(camere.isEmpty()) {
+			camere.add(new Room(1, 2, true, false));
+			camere.add(new Room(2, 3, true, true));
+			camere.add(new Room(3, 2, false, false));
+			camere.add(new Room(4, 4, true, true));
+			camere.add(new Room(5, 2, true,false));
+		}
+	}
+  
+
   //constructor
 	public RoomUI()
 	{

@@ -53,5 +53,10 @@ public class Reception
 	{
 		return nrInregistrare + ". " + numeClient + " " + prenumeClient + " " + buletinClient;
 	}
+
+	//add setter function
+	public void setCamera(Room camera) {
+		this.camera =camera;
+	}	
   
 }

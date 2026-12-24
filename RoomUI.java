@@ -50,7 +50,8 @@ public class RoomUI
 		//show the rooms in the table
 		actualizareTabel();
 
-		
+		//use JScrollPane to manage a viewport
+		JScrollPane scroll = new JScrollPane(table);
 		
 
 		

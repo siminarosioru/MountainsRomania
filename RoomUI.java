@@ -47,6 +47,10 @@ public class RoomUI
 		//create the table based on the model
 		table = new JTable(model);
 
+		//show the rooms in the table
+		actualizareTabel();
+
+		
 		
 
 		

@@ -52,7 +52,8 @@ public class RoomUI
 
 		//use JScrollPane to manage a viewport
 		JScrollPane scroll = new JScrollPane(table);
-		
+		scroll.setBounds(20, 20, 440, 200);
+		frame.add(scroll);
 
 		
   	}

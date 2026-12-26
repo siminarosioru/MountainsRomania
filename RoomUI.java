@@ -55,6 +55,9 @@ public class RoomUI
 		scroll.setBounds(20, 20, 440, 200);
 		frame.add(scroll);
 
+
+		//add a new button for deleting the room
+		JButton stergereCamera = new JButton("Sterge camera");
 		
   	}
   

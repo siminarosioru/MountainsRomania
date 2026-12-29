@@ -66,6 +66,10 @@ public class RoomUI
 			//get the selected row
 			int row = table.getSelectedRow();
 
+			//add if loop
+			if(row != -1) {
+
+			}
 			
 		});
 		

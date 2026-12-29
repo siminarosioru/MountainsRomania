@@ -63,7 +63,10 @@ public class RoomUI
 
 		//"Sterge camera" button action for deleting the room
 		stergereCamera.addActionListener(e -> {
+			//get the selected row
+			int row = table.getSelectedRow();
 
+			
 		});
 		
   	}

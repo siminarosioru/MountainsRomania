@@ -60,6 +60,11 @@ public class RoomUI
 		JButton stergereCamera = new JButton("Sterge camera");
 		stergereCamera.setBounds(20, 230, 150, 30);
 		frame.add(stergereCamera);
+
+		//"Sterge camera" button action for deleting the room
+		stergereCamera.addActionListener(e -> {
+
+		});
 		
   	}
   

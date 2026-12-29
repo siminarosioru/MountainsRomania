@@ -68,7 +68,9 @@ public class RoomUI
 
 			//add if loop
 			if(row != -1) {
-
+				int raspuns = JOptionPane.showConfirmDialog(frame, 
+						"Doriti sa stergeti camera selectata?", 
+						"Confirmare", JOptionPane.YES_NO_OPTION);
 			}
 			
 		});
